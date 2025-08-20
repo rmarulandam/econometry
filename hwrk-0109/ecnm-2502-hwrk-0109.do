@@ -10,7 +10,7 @@ set seed 12345
 *---------------------------
 * 1) Generate data
 *---------------------------
-set obs 500
+set obs 500\
 generate double z = rnormal(0,1)     // z_i ~ N(0,1)
 generate double y = 5 + z            // shift only
 generate double w = 5 + 3*z          // shift + scale

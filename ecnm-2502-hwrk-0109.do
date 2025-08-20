@@ -1,5 +1,5 @@
 *******************************************************
-* Monte Carlo & correlations — z ~ N(0,1), y=5+z, w=5+3z
+* Correlations — z ~ N(0,1), y=5+z, w=5+3z
 * Save as: simulate_corr.do
 *******************************************************
 
@@ -98,7 +98,7 @@ export delimited using "manual_correlations.csv", replace
 restore
 
 *******************************************************
-* Notes for interpretation (guides while you view the graphs):
+* Notes for interpretation:
 * - y = 5 + z is a pure shift of z: same shape/dispersion, center moved to 5.
 * - w = 5 + 3z shifts AND stretches z: same shape, mean ~5, SD ~3.
 * - Correlations with z stay near +1 because y and w are affine transforms of z
